@@ -1,8 +1,8 @@
 class Toolshed < Formula
   desc "Software tools for TRS-80 Color Computer and Dragon micro hobbyists"
   homepage "https://github.com/nitros9project/toolshed"
-  url "https://github.com/nitros9project/toolshed/archive/refs/tags/v2.7.0.tar.gz"
-  sha256 "5452aac6a9d00c060c5033c9f80e4589719ab84a7eba11fb9c77630c31b1279f"
+  url "https://github.com/nitros9project/toolshed/archive/refs/tags/v2.8.0.tar.gz"
+  sha256 "c9375b8efc0b8412ec087049870411471635b2a341ee84fe1c9c8d237adc2388"
   license :cannot_represent
   head "https://github.com/nitros9project/toolshed.git", branch: "main"
 
